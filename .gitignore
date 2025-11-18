@@ -1,0 +1,18 @@
+# 1. Sanal Ortamlar ve Python Geçici Dosyaları
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 2. Yapay Zeka / ChromaDB / Cache Dosyaları
+chroma_db_storage/
+.cache/
+*.pth
+*.pt # YOLO model dosyaları (eğer projede tutuyorsan)
+*.safetensors # HuggingFace model ağırlıkları
+
+# 3. İşletim Sistemi Dosyaları
+*.DS_Store
+Thumbs.db

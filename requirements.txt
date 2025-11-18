@@ -1,0 +1,7 @@
+ torch
+ sentence-transformers
+ ultralytics
+ supervision
+ chromadb
+ opencv-python
+ numpy
